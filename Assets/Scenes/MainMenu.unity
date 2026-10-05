@@ -10379,7 +10379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 273dad71e6f91a148aa6eb9c89118cbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HauntedMenuActions
-  gameplayScene: Prototype
+  gameplayScene: InteractionDemo
 --- !u!4 &942757756
 Transform:
   m_ObjectHideFlags: 0
@@ -15242,18 +15242,18 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'THE HOLLOW MANOR
 
-    
+
 
     Created by
 
-    
+
 
     Asiah Taylor
 
-    Iris
-    Valencia
+    Iris Valencia
 
-    Lourdes Garza
+    Lourdes
+    Garza
 
     Darian Alexander
 
