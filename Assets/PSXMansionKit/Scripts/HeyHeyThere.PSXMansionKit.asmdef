@@ -1,0 +1,6 @@
+{
+    "name": "HeyHeyThere.PSXMansionKit",
+    "rootNamespace": "HeyHeyThere.PSXMansionKit",
+    "references": ["Unity.InputSystem"],
+    "autoReferenced": true
+}
