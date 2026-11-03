@@ -5121,6 +5121,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40a65f85873ac344aa57b96c911c4023, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ManorJournalActions
+<<<<<<< HEAD
+  isLoading: 0
+=======
+>>>>>>> main
 --- !u!4 &392840065 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8559772660787471312, guid: d478ef999a9d5dd448be5ffeb6ffa615, type: 3}
