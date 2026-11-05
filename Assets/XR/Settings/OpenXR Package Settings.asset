@@ -273,6 +273,74 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
 --- !u!114 &-8316645525599797878
+--- !u!114 &-7393574531718830479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a1f07dc5afe854f9f12a4194aca3fb, type: 3}
+  m_Name: Standalone
+  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
+  features:
+  - {fileID: -2370552607421574852}
+  - {fileID: -1787807185065672895}
+  - {fileID: 6815629041779617255}
+  - {fileID: -4821590172145846649}
+  - {fileID: -8761951357902095826}
+  - {fileID: -5875558781685096062}
+  - {fileID: 9180162546937021142}
+  - {fileID: 5429139405769448615}
+  - {fileID: 8905482946419740647}
+  - {fileID: 2695529169034035245}
+  - {fileID: -4011095339447189467}
+  - {fileID: 5198353832185214239}
+  - {fileID: -5187417544124764599}
+  - {fileID: -8495732902171913711}
+  - {fileID: -3923549222842398115}
+  - {fileID: 3123536541462111077}
+  - {fileID: 6945020688854065690}
+  - {fileID: 3700097352054137324}
+  - {fileID: 2903672342923593914}
+  - {fileID: -8641481735632034531}
+  - {fileID: -8284178483644404903}
+  - {fileID: 4993078889593841560}
+  - {fileID: -8451335232031043725}
+  - {fileID: 6413901297201554315}
+  - {fileID: 1314566380873832328}
+  - {fileID: -6359693412012555195}
+  - {fileID: 8398120789160228542}
+  - {fileID: 1009012001500312499}
+  - {fileID: 8056692741192885685}
+  - {fileID: -7330803136792372798}
+  - {fileID: -8557383258994063824}
+  - {fileID: 545169090141782733}
+  - {fileID: 7158271205373451712}
+  - {fileID: 7853840552138110393}
+  - {fileID: -1486369598733610795}
+  - {fileID: -7598650171031854849}
+  - {fileID: 722645513888704775}
+  - {fileID: -6876906631895861743}
+  - {fileID: -4599613358534242731}
+  customLoaderName: 
+  m_renderMode: 1
+  m_latencyOptimization: 0
+  m_autoColorSubmissionMode: 1
+  m_colorSubmissionModes:
+    m_List: 00000000
+  m_depthSubmissionMode: 0
+  m_spacewarpMotionVectorTextureFormat: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
+  m_optimizeMultiviewRenderRegions: 0
+  m_multiviewRenderRegionsOptimizationMode: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
+  m_foveatedRenderingApi: 1
+  m_useOpenXRPredictedTime: 1
+--- !u!114 &-7330803136792372798
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2945,6 +3013,77 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
 --- !u!114 &3204957969026334106
+  m_Script: {fileID: 11500000, guid: b5a1f07dc5afe854f9f12a4194aca3fb, type: 3}
+  m_Name: Android
+  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
+  features:
+  - {fileID: -7276128695730330710}
+  - {fileID: 1046257549968917055}
+  - {fileID: -8914002973753896220}
+  - {fileID: -3321627627467098261}
+  - {fileID: 4426166442176492505}
+  - {fileID: 3314795850411350608}
+  - {fileID: -2454941831821249523}
+  - {fileID: -784048946050662903}
+  - {fileID: 5335896041810110714}
+  - {fileID: 5071177949663180904}
+  - {fileID: 3631381665554665}
+  - {fileID: -7743084668378022772}
+  - {fileID: -2830250096700715941}
+  - {fileID: 8183110158965282760}
+  - {fileID: 5372951251000588909}
+  - {fileID: -7448748952787638788}
+  - {fileID: -4438162117066762389}
+  - {fileID: -4956874361416054791}
+  - {fileID: -5104394154818498002}
+  - {fileID: -6224573317114734440}
+  - {fileID: -6310128820031429207}
+  - {fileID: 7753397519117739946}
+  - {fileID: 5811004479124587838}
+  - {fileID: 1259475666482181443}
+  - {fileID: 3060821344148158375}
+  - {fileID: 5513453221173308765}
+  - {fileID: -5750266725925665487}
+  - {fileID: 4893788873443407063}
+  - {fileID: -1115369846286688339}
+  - {fileID: 4159591610819965246}
+  - {fileID: 1006933922483441313}
+  - {fileID: -1699781415911159060}
+  - {fileID: 842407906867002771}
+  - {fileID: -5924640336128408567}
+  - {fileID: -6172746611043071226}
+  - {fileID: 8074345190534189582}
+  - {fileID: 2248704614791652459}
+  - {fileID: -1895733301554245983}
+  - {fileID: 2380114690282664967}
+  - {fileID: -3538540809240276716}
+  - {fileID: 349268037258303336}
+  - {fileID: 293296710289224184}
+  - {fileID: 338137441126045636}
+  - {fileID: 3464758371369701397}
+  - {fileID: -8560120799489017666}
+  - {fileID: 6532256024807466933}
+  - {fileID: 8485345954213001752}
+  - {fileID: -2856701029280770300}
+  - {fileID: 1510726695586088975}
+  - {fileID: -5623990772239813347}
+  - {fileID: -9202227988067613246}
+  customLoaderName: 
+  m_renderMode: 1
+  m_latencyOptimization: 0
+  m_autoColorSubmissionMode: 1
+  m_colorSubmissionModes:
+    m_List: 00000000
+  m_depthSubmissionMode: 0
+  m_spacewarpMotionVectorTextureFormat: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
+  m_optimizeMultiviewRenderRegions: 0
+  m_multiviewRenderRegionsOptimizationMode: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
+  m_foveatedRenderingApi: 1
+  m_useOpenXRPredictedTime: 1
+--- !u!114 &2248704614791652459
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3180,6 +3319,34 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
 --- !u!114 &4035086964960520227
+  targetDevices:
+  - visibleName: Quest
+    manifestName: quest
+    enabled: 1
+  - visibleName: Quest 2
+    manifestName: quest2
+    enabled: 1
+  - visibleName: Quest Pro
+    manifestName: cambria
+    enabled: 1
+  - visibleName: Quest 3
+    manifestName: eureka
+    enabled: 1
+  - visibleName: Quest 3S
+    manifestName: quest3s
+    enabled: 1
+  forceRemoveInternetPermission: 0
+  m_symmetricProjection: 0
+  systemSplashScreen: {fileID: 0}
+  enableSystemKeyboard: 0
+  m_optimizeBufferDiscards: 1
+  lateLatchingMode: 0
+  lateLatchingDebug: 0
+  optimizeMultiviewRenderRegions: 0
+  m_multiviewRenderRegionsOptimizationMode: 0
+  m_hasMigratedMultiviewRenderRegions: 1
+  spacewarpMotionVectorTextureFormat: 0
+--- !u!114 &4426166442176492505
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
