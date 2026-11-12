@@ -4566,6 +4566,69 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1720609593323184375, guid: 14090450a8a2cee05a2db02e123b84a6, type: 3}
   m_PrefabInstance: {fileID: 1321904776}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1366247267
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1366247270}
+  - component: {fileID: 1366247269}
+  - component: {fileID: 1366247268}
+  m_Layer: 0
+  m_Name: InventoryManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1366247268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366247267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b09ddc8312153e4cbb861bc78877f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryController
+  inventoryPanel: {fileID: 1133522728}
+  toggleInventoryAction: {fileID: 1040856551611313395, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+--- !u!114 &1366247269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366247267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f00bb11239e854546948ab9d3d94b494, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryManager
+  keyLabel: {fileID: 0}
+  keyIcon: {fileID: 0}
+  keyButton: {fileID: 0}
+  itemDescription: {fileID: 0}
+--- !u!4 &1366247270
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366247267}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 6.41, y: 1.34054, z: 0.9788}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1371740857
 GameObject:
   m_ObjectHideFlags: 0
@@ -8073,3 +8136,4 @@ SceneRoots:
   - {fileID: 647291673}
   - {fileID: 1616955973}
   - {fileID: 1623978365}
+  - {fileID: 1366247270}
