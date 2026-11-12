@@ -895,6 +895,38 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 81885367}
   m_CullTransparentMesh: 1
+--- !u!4 &89398506 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 901618789}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &89398507 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6640002710935096923, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 901618789}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fa7b4195685c3846be746c74f0ab2f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &89398508 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7087216161968780173, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 901618789}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 901618797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 626a4d6723d6ad24b9aebb811ad5a3dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.ContinuousMoveProvider
+--- !u!143 &89398509 stripped
+CharacterController:
+  m_CorrespondingSourceObject: {fileID: 6232745470614056090, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 901618789}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &125650279
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5069,6 +5101,18 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7087216161968780173, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_Mediator
+      value: 
+      objectReference: {fileID: 89398507}
+    - target: {fileID: 7087216161968780173, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_ForwardSource
+      value: 
+      objectReference: {fileID: 901618790}
+    - target: {fileID: 7087216161968780173, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_LeftHandMoveInput.m_InputActionReference
+      value: 
+      objectReference: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
     - target: {fileID: 8559622106701032237, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_HapticImpulsePlayer
       value: 
@@ -5186,7 +5230,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05ccad046dc7ef9498c720fe2ef24525, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SmoothMovementController
-  moveProvider: {fileID: 0}
+  moveProvider: {fileID: 89398508}
   moveAction: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   maxSpeed: 2
   acceleration: 3
@@ -5203,9 +5247,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 535697448364ca54fa371c364e049f3b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DashMovement
-  xrOrigin: {fileID: 0}
-  playerCamera: {fileID: 0}
-  characterController: {fileID: 0}
+  xrOrigin: {fileID: 89398506}
+  playerCamera: {fileID: 901618790}
+  characterController: {fileID: 89398509}
   dashAction: {fileID: -2504106241975955716, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   dashDistance: 2
   dashCooldown: 2
