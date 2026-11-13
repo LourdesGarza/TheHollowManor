@@ -17,24 +17,48 @@ public class DashMovement : MonoBehaviour
 
     private float nextDashTime;
 
+    void OnEnable()
+    {
+        // Enable the dash button input.
+        if (dashAction != null && dashAction.action != null)
+        {
+            dashAction.action.Enable();
+        }
+    }
+
     void Update()
     {
         if (dashAction == null || dashAction.action == null)
             return;
 
-        if (dashAction.action.WasPressedThisFrame()
-            && Time.time >= nextDashTime)
+        // Dash when the player presses B.
+        if (dashAction.action.WasPressedThisFrame() &&
+            Time.time >= nextDashTime)
         {
             Dash();
         }
+
+        // Press P to test the dash without the headset.
+#if UNITY_EDITOR
+        if (Keyboard.current != null &&
+            Keyboard.current.pKey.wasPressedThisFrame &&
+            Time.time >= nextDashTime)
+        {
+            Dash();
+        }
+#endif
     }
 
     void Dash()
     {
         if (xrOrigin == null || playerCamera == null ||
             characterController == null)
+        {
+            Debug.LogWarning("Dash references are missing.");
             return;
+        }
 
+        // Dash in the direction the player is looking.
         Vector3 direction = playerCamera.forward;
         direction.y = 0f;
         direction.Normalize();
@@ -44,6 +68,7 @@ public class DashMovement : MonoBehaviour
 
         Vector3 start = characterController.transform.position;
         float radius = characterController.radius;
+
         float height = Mathf.Max(
             characterController.height,
             radius * 2f
@@ -59,6 +84,7 @@ public class DashMovement : MonoBehaviour
 
         float safeDistance = dashDistance;
 
+        // Stop the dash before hitting a wall.
         if (Physics.CapsuleCast(
             bottom,
             top,
@@ -78,8 +104,7 @@ public class DashMovement : MonoBehaviour
         if (safeDistance <= 0f)
             return;
 
-        // Temporarily disable the controller
-        // to reposition the XR rig.
+        // Move the XR Origin forward.
         characterController.enabled = false;
 
         xrOrigin.position += direction * safeDistance;
@@ -87,5 +112,7 @@ public class DashMovement : MonoBehaviour
         characterController.enabled = true;
 
         nextDashTime = Time.time + dashCooldown;
+
+        Debug.Log("Player dashed!");
     }
 }
