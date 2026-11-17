@@ -37,20 +37,23 @@ namespace HollowManor.Comfort
         public Color vignetteColor = Color.black;
 
         [Tooltip("How much clear view is left in the centre at full strength (half-angle, degrees). Smaller = stronger tunnel.")]
-        [Range(15f, 60f)] public float apertureDegrees = 30f;
+        [Range(15f, 60f)] public float apertureDegrees = 20f;
+
+        [Tooltip("Half-angle where the vignette starts to appear. Must be inside the headset's field of view (Quest 3 is about 50 degrees).")]
+        [Range(35f, 60f)] public float startDegrees = 45f;
 
         [Tooltip("Softness of the vignette edge.")]
-        [Range(0.02f, 0.5f)] public float feather = 0.2f;
+        [Range(0.02f, 0.5f)] public float feather = 0.15f;
 
         [Header("When the vignette appears")]
         [Tooltip("Movement speed (m/s) where the vignette starts to appear.")]
         public float moveSpeedStart = 0.2f;
         [Tooltip("Movement speed (m/s) where the vignette is at full strength.")]
-        public float moveSpeedFull = 2.5f;
+        public float moveSpeedFull = 1.5f;
         [Tooltip("Turn speed (deg/s) where the vignette starts to appear.")]
         public float turnSpeedStart = 15f;
         [Tooltip("Turn speed (deg/s) where the vignette is at full strength.")]
-        public float turnSpeedFull = 90f;
+        public float turnSpeedFull = 60f;
 
         [Tooltip("Jumps larger than this in one frame (teleports) are ignored.")]
         public float maxStepDistance = 1.0f;
@@ -71,7 +74,6 @@ namespace HollowManor.Comfort
         // from the centre of view, which is outside the Quest 3 field of view.
         const float QuadDistance = 0.5f;
         const float QuadEdgeDegrees = 65f;
-        const float OpenRadius = 1.6f; // radius used when the vignette is fully open
 
         static readonly int ColorId = Shader.PropertyToID("_Color");
         static readonly int RadiusId = Shader.PropertyToID("_Radius");
@@ -263,9 +265,11 @@ namespace HollowManor.Comfort
             quadRenderer.enabled = show;
             if (!show) return;
 
-            // Convert the aperture angle to the quad's -1..1 space.
-            float clearRadius = Mathf.Tan(apertureDegrees * Mathf.Deg2Rad) / Mathf.Tan(QuadEdgeDegrees * Mathf.Deg2Rad);
-            float radius = Mathf.Lerp(OpenRadius, clearRadius + feather, CurrentIntensity);
+            // Work in view angles so every level is visible inside the headset's field of view:
+            // intensity 0 -> clear view up to startDegrees, intensity 1 -> clear view only up to apertureDegrees.
+            float clearAngle = Mathf.Lerp(startDegrees, apertureDegrees, CurrentIntensity);
+            float clearRadius = Mathf.Tan(clearAngle * Mathf.Deg2Rad) / Mathf.Tan(QuadEdgeDegrees * Mathf.Deg2Rad);
+            float radius = clearRadius + feather;
 
             material.SetColor(ColorId, vignetteColor);
             material.SetFloat(RadiusId, radius);
