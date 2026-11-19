@@ -33,13 +33,13 @@ EditorBuildSettings:
     path: Assets/Scenes/SecretChamber_repaired.unity
     guid: 3f909d0b4d50e0a4c8311d398dbcbe80
   - enabled: 1
-    path: Assets/Scenes/hallway.unity
+    path: Assets/Scenes/Hallway.unity
     guid: 310b89835584dc94dbacfe7f171890a4
   - enabled: 1
     path: Assets/Scenes/Kitchen.unity
     guid: 62447f87059e78d42a8beb867002b775
   - enabled: 1
-    path: Assets/Scenes/yard.unity
+    path: Assets/Scenes/Yard.unity
     guid: 17097093c8fdec548ac012bf542b8d7a
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: bfa1182bd221b4ca89619141f66f1260, type: 2}
