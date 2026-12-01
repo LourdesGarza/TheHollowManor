@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: cc50d408b3cc55846b860c8d75d31b03
+AssetOrigin:
+  serializedVersion: 1
+  productId: 321869
+  packageName: 'Forgotten Realms: Free Example'
+  packageVersion: 1.0
+  assetPath: Assets/Shaded Spectrum/Forgotten Realms Free Example/Demo/Demo Scene/Lightmap-0_comp_dir.png
+  uploadId: 760265
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -128,10 +135,3 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 321869
-  packageName: 'Forgotten Realms: Free Example'
-  packageVersion: 1.0
-  assetPath: Assets/Shaded Spectrum/Forgotten Realms Free Example/Demo/Demo Scene/Lightmap-0_comp_dir.png
-  uploadId: 760265
