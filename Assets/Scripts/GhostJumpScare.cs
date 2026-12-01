@@ -7,6 +7,9 @@ public class GhostJumpScare : MonoBehaviour
     // The ghost that appears during the jumpscare.
     public GameObject ghost;
 
+    // Audio source used for the jumpscare sound.
+    public AudioSource jumpscareAudio;
+
     // The player's VR camera.
     public Transform playerCamera;
 
@@ -69,6 +72,12 @@ public class GhostJumpScare : MonoBehaviour
 
             // Show the ghost.
             ghost.SetActive(true);
+
+            // Play the sound when the ghost appears.
+            if (jumpscareAudio != null)
+            {
+                jumpscareAudio.Play();
+            }
         }
 
         Debug.Log("Ghost jumpscare started!");
