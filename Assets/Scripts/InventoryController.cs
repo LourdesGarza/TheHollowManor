@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class InventoryController : MonoBehaviour
 {
     public GameObject inventoryPanel;
+    public GameObject documentViewer;
     public InputActionReference toggleInventoryAction;
 
     void OnEnable()
@@ -41,6 +42,16 @@ public class InventoryController : MonoBehaviour
 
     public void ToggleInventory()
     {
+        // Close the document if the player is reading one.
+        if (documentViewer != null &&
+            documentViewer.activeSelf)
+        {
+            documentViewer.SetActive(false);
+            inventoryPanel.SetActive(false);
+            return;
+        }
+
+        // Open or close the inventory normally.
         if (inventoryPanel != null)
         {
             inventoryPanel.SetActive(!inventoryPanel.activeSelf);
