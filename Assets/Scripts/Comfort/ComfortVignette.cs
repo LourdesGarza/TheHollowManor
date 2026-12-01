@@ -277,7 +277,7 @@ namespace HollowManor.Comfort
         }
 
         /// <summary>Briefly show the vignette so the player can see the strength they picked.</summary>
-        public void Preview(float previewAmount, float seconds = 1.2f)
+        public void Preview(float previewAmount, float seconds = 2f)
         {
             previewStrength = Mathf.Clamp01(previewAmount);
             previewTimer = seconds;
