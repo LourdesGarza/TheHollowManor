@@ -1,5 +1,6 @@
 using UnityEditor;
 using UnityEditor.SceneManagement;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -7,7 +8,8 @@ using UnityEngine.UI;
 /// <summary>
 /// Editor helper: Tools > Hollow Manor > Set Up Backyard Ghost Mission.
 /// Adds the ghost, the respawn point, the catch fade and the mission object to the yard scene,
-/// puts the rusty key by the old well, and locks the kitchen door until the key is collected.
+/// puts the rusty key by the old well, and locks the kitchen door until the key is collected
+/// (with a "locked" message in front of the player and the same door sounds the other rooms use).
 /// Safe to run again: it reuses objects it already created instead of making duplicates.
 /// </summary>
 public static class BackyardGhostSetup
@@ -149,10 +151,92 @@ public static class BackyardGhostSetup
             Debug.LogWarning("Backyard setup: couldn't find KitchenDoorTrigger, door not locked.");
         }
 
+        // 7) Locked-door message (shown by DoorTrigger when the player doesn't have the key yet) + door sounds.
+        if (door != null)
+        {
+            TMP_Text messageText = CreateDoorMessage(head.transform, out GameObject messageCanvas);
+            var doorSO = new SerializedObject(door);
+            doorSO.FindProperty("doorMessageCanvas").objectReferenceValue = messageCanvas;
+            doorSO.FindProperty("doorMessage").objectReferenceValue = messageText;
+            var locked = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/Audio/SoundEffects/DoorLocked.mp3");
+            var unlock = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/Audio/SoundEffects/DoorUnlock.mp3");
+            if (locked != null) doorSO.FindProperty("lockedSound").objectReferenceValue = locked;
+            if (unlock != null) doorSO.FindProperty("unlockSound").objectReferenceValue = unlock;
+            doorSO.ApplyModifiedPropertiesWithoutUndo();
+        }
+
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene);
         Selection.activeGameObject = ghost;
         Debug.Log("Backyard ghost mission set up and yard scene saved.");
+    }
+
+    /// <summary>
+    /// Small world-space message that rides in front of the player's view (child of the head camera).
+    /// Half a metre out so it isn't hidden behind the wall when the player is standing at the door.
+    /// </summary>
+    private static TMP_Text CreateDoorMessage(Transform head, out GameObject canvasGO)
+    {
+        Transform existing = head.Find("DoorMessageCanvas");
+        if (existing != null)
+        {
+            canvasGO = existing.gameObject;
+        }
+        else
+        {
+            canvasGO = new GameObject("DoorMessageCanvas", typeof(RectTransform), typeof(Canvas));
+            canvasGO.transform.SetParent(head, false);
+        }
+
+        Canvas canvas = canvasGO.GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.WorldSpace;
+        canvas.sortingOrder = 500;
+
+        var canvasRT = (RectTransform)canvasGO.transform;
+        canvasRT.sizeDelta = new Vector2(900f, 260f);
+        canvasRT.localPosition = new Vector3(0f, -0.05f, 0.5f);
+        canvasRT.localRotation = Quaternion.identity;
+        canvasRT.localScale = Vector3.one * 0.0005f;
+
+        Transform bg = canvasRT.Find("Background");
+        if (bg == null)
+        {
+            var go = new GameObject("Background", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+            go.transform.SetParent(canvasRT, false);
+            bg = go.transform;
+        }
+        Stretch((RectTransform)bg, 0f);
+        Image bgImage = bg.GetComponent<Image>();
+        bgImage.color = new Color(0f, 0f, 0f, 0.65f);
+        bgImage.raycastTarget = false;
+
+        Transform textT = canvasRT.Find("DoorMessage");
+        if (textT == null)
+        {
+            var go = new GameObject("DoorMessage", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+            go.transform.SetParent(canvasRT, false);
+            textT = go.transform;
+        }
+        Stretch((RectTransform)textT, 30f);
+        var text = textT.GetComponent<TextMeshProUGUI>();
+        text.text = "The door is locked.\nYou need the rusty key.";
+        text.fontSize = 56f;
+        text.alignment = TextAlignmentOptions.Center;
+        text.color = Color.white;
+        text.raycastTarget = false;
+
+        canvasGO.SetActive(false); // DoorTrigger turns it on when needed
+        return text;
+    }
+
+    private static void Stretch(RectTransform rt, float padding)
+    {
+        rt.anchorMin = Vector2.zero;
+        rt.anchorMax = Vector2.one;
+        rt.offsetMin = new Vector2(padding, padding);
+        rt.offsetMax = new Vector2(-padding, -padding);
+        rt.localScale = Vector3.one;
+        rt.localRotation = Quaternion.identity;
     }
 
     private static GameObject FindOrCreate(string name, out bool created)
