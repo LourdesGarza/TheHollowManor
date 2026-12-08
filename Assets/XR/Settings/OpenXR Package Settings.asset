@@ -1212,7 +1212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647cc0545697264a9878224faada6d5, type: 3}
   m_Name: MetaQuestFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.MetaQuestSupport::UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Meta Quest Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.metaquest
@@ -2052,8 +2052,8 @@ MonoBehaviour:
   - {fileID: 9168459053984567204}
   - {fileID: 5841049652397636214}
   - {fileID: -1017340982110996679}
-  - {fileID: -4106967563551815776}
-  - {fileID: -1735381092924828181}
+  - {fileID: -1231235016308193332}
+  - {fileID: 8881948043234181347}
   - {fileID: 5027234850535059669}
   - {fileID: 426323738908758585}
   - {fileID: 5730819293132547166}
@@ -2064,7 +2064,7 @@ MonoBehaviour:
   - {fileID: 6609070839737262994}
   - {fileID: -3394204169805197100}
   - {fileID: -9089248115667246071}
-  - {fileID: -1378513534633537755}
+  - {fileID: 8356549281244528849}
   - {fileID: -3219739199175879666}
   - {fileID: 2077174703107554206}
   - {fileID: -4842222371818440132}
@@ -2283,7 +2283,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6096094d69d82cc40947df806f66ab34, type: 3}
   m_Name: OpenXRCompositionLayersFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.CompositionLayers.OpenXRCompositionLayersFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Composition Layers Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.compositionlayers
