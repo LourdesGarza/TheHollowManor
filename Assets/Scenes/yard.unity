@@ -14012,7 +14012,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< HEAD
 --- !u!1 &1527988322
 GameObject:
   m_ObjectHideFlags: 0
@@ -14219,8 +14218,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3f57d6f22daa8a44fad4505656544eb7, type: 3}
-=======
->>>>>>> 1780a94e6074bc0cec986a6239f6c67ed2906b28
 --- !u!1 &1560987240
 GameObject:
   m_ObjectHideFlags: 0
@@ -17636,7 +17633,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-<<<<<<< HEAD
 --- !u!1 &1899011481
 GameObject:
   m_ObjectHideFlags: 0
@@ -17785,9 +17781,6 @@ CanvasRenderer:
   m_GameObject: {fileID: 1899011481}
   m_CullTransparentMesh: 1
 --- !u!1001 &1942044453
-=======
---- !u!1001 &1934924421
->>>>>>> 1780a94e6074bc0cec986a6239f6c67ed2906b28
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -20100,7 +20093,6 @@ SceneRoots:
   - {fileID: 1433804368}
   - {fileID: 174063698}
   - {fileID: 1637446167}
-<<<<<<< HEAD
   - {fileID: 249601409}
   - {fileID: 245966681}
   - {fileID: 1629541060}
@@ -20127,6 +20119,4 @@ SceneRoots:
   - {fileID: 1559762624}
   - {fileID: 1716240919}
   - {fileID: 1942044453}
-=======
   - {fileID: 2050301458}
->>>>>>> 1780a94e6074bc0cec986a6239f6c67ed2906b28
