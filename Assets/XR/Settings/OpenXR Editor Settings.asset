@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Keys: 0700000001000000
   Values:
-  - featureSets: []
+  - featureSets:
+    - com.unity.openxr.featureset.meta
   - featureSets:
     - com.unity.openxr.featureset.meta
     - com.unity.openxr.featureset.android
