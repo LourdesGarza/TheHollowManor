@@ -1,4 +1,0 @@
-Optional shelf BoxCollider settings after selecting the shelf in Unity:
-Center: X 0, Y 1.05, Z 0
-Size:   X 1.56, Y 2.10, Z 0.50
-This single box makes the entire shelf solid (not individual shelves). If you want to place VR objects ON shelves, create one thin BoxCollider per shelf level at Y .30, .79, 1.28 and 1.77 instead.

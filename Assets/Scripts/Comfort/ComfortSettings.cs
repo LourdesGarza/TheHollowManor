@@ -161,48 +161,18 @@ namespace HollowManor.Comfort
 
         // ---------- Input ----------
 
-        void OnCyclePressed(InputAction.CallbackContext ctx) => TryCycle();
-        void OnTurnTogglePressed(InputAction.CallbackContext ctx) => TryToggleTurn();
-
-        void TryCycle()
+        void OnCyclePressed(InputAction.CallbackContext ctx)
         {
             if (Time.unscaledTime - lastCycleTime < ButtonCooldown) return;
             lastCycleTime = Time.unscaledTime;
             CycleComfortLevel();
         }
 
-        void TryToggleTurn()
+        void OnTurnTogglePressed(InputAction.CallbackContext ctx)
         {
             if (Time.unscaledTime - lastTurnToggleTime < ButtonCooldown) return;
             lastTurnToggleTime = Time.unscaledTime;
             ToggleTurnMode();
-        }
-
-        // Backup controller reading through Unity's XR input API. This works with any
-        // OpenXR controller profile (Quest Link, Air Link or a Quest build), even if the
-        // Input System binding names above don't match the controller layout.
-        bool prevMenu, prevStickClick, loggedController;
-
-        void Update()
-        {
-            if (isDuplicate) return;
-            UnityEngine.XR.InputDevice left = UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.LeftHand);
-            if (!left.isValid) return;
-
-            if (!loggedController)
-            {
-                loggedController = true;
-                Debug.Log("[ComfortSettings] Left controller detected: " + left.name +
-                          ". Menu button = vignette level, thumbstick click = turn style.", this);
-            }
-
-            bool menu = left.TryGetFeatureValue(UnityEngine.XR.CommonUsages.menuButton, out bool m) && m;
-            bool click = left.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxisClick, out bool c) && c;
-
-            if (menu && !prevMenu) TryCycle();
-            if (click && !prevStickClick) TryToggleTurn();
-            prevMenu = menu;
-            prevStickClick = click;
         }
 
         // ---------- Public API (usable from UI events) ----------

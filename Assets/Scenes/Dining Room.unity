@@ -597,7 +597,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorTrigger
   sceneToLoad: Foyer
-  spawnPosition: {x: 10.4, y: 0, z: 4}
+  spawnPosition: {x: 0, y: 3, z: 8.2}
   doorRequirement: 0
   inventoryManager: {fileID: 640303735}
   doorMessageCanvas: {fileID: 0}
