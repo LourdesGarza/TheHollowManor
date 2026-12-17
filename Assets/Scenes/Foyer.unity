@@ -7795,7 +7795,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d13744e6e00868f4db981fe18556e89e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorTrigger
-  sceneToLoad: hallway
+  sceneToLoad: Hallway
   spawnPosition: {x: -1.376, y: 0, z: 3.14}
   doorRequirement: 0
   inventoryManager: {fileID: 1768343189}
@@ -19578,7 +19578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d13744e6e00868f4db981fe18556e89e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorTrigger
-  sceneToLoad: hallway
+  sceneToLoad: Hallway
   spawnPosition: {x: -1.376, y: 0, z: 3.14}
   doorRequirement: 0
   inventoryManager: {fileID: 1768343189}
