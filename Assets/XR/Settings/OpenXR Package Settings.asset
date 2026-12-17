@@ -339,6 +339,37 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &-7590051657253916941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a1f07dc5afe854f9f12a4194aca3fb, type: 3}
+  m_Name: Metro
+  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
+  features:
+  - {fileID: -4962004182016323776}
+  - {fileID: 2545964660311995436}
+  - {fileID: 6812672316971770971}
+  customLoaderName: 
+  m_renderMode: 1
+  m_latencyOptimization: 0
+  m_autoColorSubmissionMode: 1
+  m_colorSubmissionModes:
+    m_List: 00000000
+  m_depthSubmissionMode: 0
+  m_spacewarpMotionVectorTextureFormat: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
+  m_optimizeMultiviewRenderRegions: 0
+  m_multiviewRenderRegionsOptimizationMode: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
+  m_foveatedRenderingApi: 1
+  m_useOpenXRPredictedTime: 1
 --- !u!114 &-7493999246959426181
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1016,6 +1047,28 @@ MonoBehaviour:
   customRuntimeLoaderName: 
   m_MessageSeverity: 4369
   m_MessageType: 15
+--- !u!114 &-4962004182016323776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f928d0d73a35f294fbe357ca17aa3547, type: 3}
+  m_Name: MicrosoftHandInteraction Metro
+  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MicrosoftHandInteraction
+  m_enabled: 0
+  nameUi: Microsoft Hand Interaction Profile
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.handtracking
+  openxrExtensionStrings: XR_MSFT_hand_interaction
+  company: Unity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &-4875718199293751994
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1645,26 +1698,26 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -9220763711656394163}
+  - {fileID: 5023477335179291772}
   - {fileID: -3531204365252816221}
   - {fileID: -3808546696699631089}
-  - {fileID: -8437602684752359410}
+  - {fileID: -6165619652242371700}
   - {fileID: 3444696602613231825}
-  - {fileID: -6078254955873496243}
+  - {fileID: 4454234992226603230}
   - {fileID: 622722069289463937}
   - {fileID: -8843702992914762179}
   - {fileID: -3245061353365802504}
-  - {fileID: -7167612293578097534}
+  - {fileID: 4314030104296670022}
   - {fileID: 4403691705579284670}
   - {fileID: -4704160778926778145}
-  - {fileID: -5547942297167459325}
+  - {fileID: -1426615597490117634}
   - {fileID: 1143220859298066832}
   - {fileID: 3592508295219470587}
   - {fileID: 6137567275944561941}
   - {fileID: 5084645436977587808}
   - {fileID: 4306422657835165597}
   - {fileID: 1829862623428940305}
-  - {fileID: -8019742482791773763}
+  - {fileID: 8568384639518479011}
   - {fileID: -5530558423197581375}
   - {fileID: 4416898344605953794}
   - {fileID: 4394425837574951931}
@@ -1683,7 +1736,7 @@ MonoBehaviour:
   - {fileID: -3500593345505399834}
   - {fileID: -314679662171644562}
   - {fileID: -8771935024321472418}
-  - {fileID: -3574758801793133240}
+  - {fileID: -2867325229569518116}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1965,10 +2018,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f0ebc320a151d3408ea1e9fce54d40e, type: 3}
   m_Name: OpenXR Package Settings
   m_EditorClassIdentifier: Unity.XR.OpenXR.Editor::UnityEditor.XR.OpenXR.OpenXRPackageSettings
-  Keys: 0100000007000000
+  Keys: 01000000070000000e000000
   Values:
   - {fileID: -2525096441995605665}
   - {fileID: 5670512854218020253}
+  - {fileID: -7590051657253916941}
 --- !u!114 &86316918379535683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2147,6 +2201,28 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   m_UseRightHandedNDC: 0
+--- !u!114 &2545964660311995436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b213d3e3c7f3109449eb46a4c8ee42f0, type: 3}
+  m_Name: XrPerformanceSettingsFeature Metro
+  m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings.XrPerformanceSettingsFeature
+  m_enabled: 0
+  nameUi: XR Performance Settings
+  version: 1.0.0
+  featureIdInternal: com.unity.openxr.feature.extension.performance_settings
+  openxrExtensionStrings: XR_EXT_performance_settings
+  company: Unity
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &2829813863236782784
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2711,8 +2787,8 @@ MonoBehaviour:
   - {fileID: 9168459053984567204}
   - {fileID: 5841049652397636214}
   - {fileID: -1017340982110996679}
-  - {fileID: -1231235016308193332}
-  - {fileID: 8881948043234181347}
+  - {fileID: -3467139132758697763}
+  - {fileID: 5163986275767843815}
   - {fileID: 5027234850535059669}
   - {fileID: 426323738908758585}
   - {fileID: 5730819293132547166}
@@ -2723,13 +2799,13 @@ MonoBehaviour:
   - {fileID: 6609070839737262994}
   - {fileID: -3394204169805197100}
   - {fileID: -9089248115667246071}
-  - {fileID: 8356549281244528849}
-  - {fileID: -7244782232212538970}
+  - {fileID: 86316918379535683}
+  - {fileID: -3219739199175879666}
   - {fileID: 2077174703107554206}
   - {fileID: -4842222371818440132}
   - {fileID: 7183237974343983725}
   - {fileID: 5047647127380037629}
-  - {fileID: -5572009894405173937}
+  - {fileID: -5069258021478635497}
   - {fileID: -3390514493638834003}
   - {fileID: -6227474149015588964}
   - {fileID: -4724206550257093323}
@@ -2751,7 +2827,7 @@ MonoBehaviour:
   - {fileID: 9009968829559608624}
   - {fileID: -5234378498093608722}
   - {fileID: 6247252740363942174}
-  - {fileID: -9067752043570331295}
+  - {fileID: -2535563909543608631}
   - {fileID: 871282716883077735}
   - {fileID: -8488314790581026544}
   - {fileID: 7641574941596125600}
@@ -2930,6 +3006,29 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &6812672316971770971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e314dfef9af0904e80129bcc0a79361, type: 3}
+  m_Name: HandTracking Metro
+  m_EditorClassIdentifier: Unity.XR.Hands::UnityEngine.XR.Hands.OpenXR.HandTracking
+  m_enabled: 0
+  nameUi: Hand Tracking Subsystem
+  version: 0.0.1
+  featureIdInternal: com.unity.openxr.feature.input.handtrackingsubsystem
+  openxrExtensionStrings: XR_EXT_hand_tracking
+  company: Unity
+  priority: -100
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+  m_AutoStartSubsystem: 1
 --- !u!114 &7183237974343983725
 MonoBehaviour:
   m_ObjectHideFlags: 0
