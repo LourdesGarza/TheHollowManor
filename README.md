@@ -21,14 +21,17 @@ This project was developed as part of CST-320 at Grand Canyon University, focusi
 
 ## Environments
 
-- Bedroom
+- Bedroom1
+- Bedroom2
+- Bedroom3
+- Bedroom4
 - Hallway
 - Library
 - Kitchen
 - Secret Chamber
-- Backyard
+- Yard
 
-Each environment contributes to the overall mystery through exploration, environmental storytelling, and puzzle-solving.
+Each envirnment contributes to the overall mystery through exploration, environmental storytelling, and puzzle-solving.
 
 ## Technologies Used
 
